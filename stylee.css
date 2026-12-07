@@ -1,0 +1,35 @@
+body {
+    background-color: #e6e6fa;
+    font-family: Arial;
+}
+.container {
+    background-color: white;
+    width: 300px;
+    margin: 100px auto;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+h2 {
+    color: purple;
+}
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+a {
+    color: purple;
+    text-decoration: none;
+}
